@@ -1,0 +1,102 @@
+[01;36m[ > ][00m Checking ADMIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:admin[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking LOGIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:login[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking ADMINLOGIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:adminlogin[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking CPLOGIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:cplogin[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking WEBLOGIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:weblogin[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking QUICKLOGIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:quicklogin[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking WP-ADMIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:wp-admin[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking WP-LOGIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:wp-login[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking PORTAL [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:portal[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking USERPORTAL [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:userportal[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking LOGINPANEL [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:loginpanel[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking REMOTE [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:remote[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DASHBOARD [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:dashboard[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking AUTH [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:auth[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking EXCHANGE [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:exchange[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking FORGOTPASSWORD [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:ForgotPassword[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking TEST [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:test[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking .GIT [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:.git[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking BACKUP [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:backup[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+ 
+[01;36m[ > ][00m Checking DOC [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:doc[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DOT [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:dot[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DOCM [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:docm[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DOCX [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:docx[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DOTX [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:dotx[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking XLS [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:xls[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking XLSM [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:xlsm[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking XLSX [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:xlsx[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking PPT [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:ppt[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking PPTX [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:pptx[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking MDB [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:mdb[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking PDF [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:pdf[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking SQL [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:sql[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking TXT [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:txt[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking RTF [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:rtf[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking CSV [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:csv[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking XML [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:xml[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking CONF [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:conf[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DAT [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:dat[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking INI [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:ini[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking LOG [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:log[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking ID_RSA ID_RSA.PUB [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in index of:id_rsa id_rsa.pub[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking PY [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:py[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking HTML [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:html[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking SH [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:sh[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking ODT [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:odt[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking KEY [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:key[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking SIGN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:sign[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking MD [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:md[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking OLD [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:old[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking BIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:bin[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking CER [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:cer[00m [00;33m][00m

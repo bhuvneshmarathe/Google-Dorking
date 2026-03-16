@@ -1,0 +1,12 @@
+[01;36m[ > ][00m Checking ADMIN [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in inurl:admin[00m [00;33m][00m
+	[01;31m[ ! ][00m Google thinks you are the robot and has banned you;) How dare he? So, you have to wait some time to unban or change your ip!
+[01;36m[ > ][00m Checking DOC [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:doc[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DOT [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:dot[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DOCM [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:docm[00m [00;33m][00m
+	[01;31m[ - ][00m No results
+[01;36m[ > ][00m Checking DOCX [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in filetype:docx[00m [00;33m][00m
+	[01;31m[ ! ][00m Google thinks you are the robot and has banned you;) How dare he? So, you have to wait some time to unban or change your ip!
+[01;36m[ > ][00m Checking "INDEX OF" "PARENT DIRECTORY" [00;33m[ Google query:[00m[01;36m site:mituniversity.ac.in intitle:"index of" "parent directory"[00m [00;33m][00m
+	[01;31m[ ! ][00m Google thinks you are the robot and has banned you;) How dare he? So, you have to wait some time to unban or change your ip!
